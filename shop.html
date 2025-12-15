@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Modenity</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        .filter-accordion {
+            width: 100%;
+        }
+
+        .accordion-item {
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 10px;
+        }
+
+        .accordion-header {
+            color: black;
+            padding: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            position: relative;
+            background: #f8f8f8;
+            border-radius: 5px;
+        }
+
+        .accordion-header:hover {
+            background: #eee;
+        }
+
+        .accordion-content {
+            color: black;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            padding-left: 5px;
+        }
+
+        .accordion-content ul {
+            list-style: none;
+            padding: 10px;
+            margin: 0;
+            max-height: 200px;
+            /* scrollable limit */
+            overflow-y: auto;
+        }
+
+        .accordion-content ul li {
+            padding: 6px 4px;
+            cursor: pointer;
+        }
+
+        .accordion-content ul li:hover {
+            color: #007bff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <div class="top-header container-fluid bg-primary px-5">
+        <div class="row align-items-center py-2">
+
+            <!-- Logo (Left) -->
+            <div class="col-6 col-lg-3">
+                <a href="index.html" class="navbar-brand p-0">
+                    <img src="./img/logo.png" alt="Logo" width="150">
+                </a>
+            </div>
+
+            <!-- Center Navigation -->
+            <div class="col-lg-6 d-none d-lg-flex justify-content-center">
+                <nav class="navbar navbar-expand navbar-dark">
+                    <ul class="navbar-nav gap-4">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="shop.html">Our Collections</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="projects.html">Curated Works</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="the-vault.html">The Vault</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">Our Story</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <!-- Right: Search + Language -->
+            <div class="col-6 col-lg-3 d-flex justify-content-end align-items-center gap-10">
+
+                <!-- Search -->
+                <button class="btn btn-light rounded-circle p-4">
+                    <i class="fas fa-search text-primary"></i>
+                </button>
+
+                <!-- Language Dropdown -->
+                <div class="dropdown">
+                    <a href="#" class="text-white dropdown-toggle" data-bs-toggle="dropdown">
+                        English
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end rounded">
+                        <a href="#" class="dropdown-item">English</a>
+                        <a href="#" class="dropdown-item">Turkish</a>
+                        <a href="#" class="dropdown-item">Spanish</a>
+                        <a href="#" class="dropdown-item">Italian</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Toggle -->
+                <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mobileMenu">
+                    <span class="fa fa-bars text-white"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="collapse d-lg-none" id="mobileMenu">
+            <nav class="navbar navbar-dark">
+                <ul class="navbar-nav py-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Our Collections</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Curated Works</a></li>
+                    <li class="nav-item"><a class="nav-link" href="the-vault.html">The Vault</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Our Story</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Single Page Header start -->
+    <div class="container-fluid page-header">
+        <h1 class="text-center text-white display-6 wow fadeInUp" data-wow-delay="0.1s">Our Collection</h1>
+        <ol class="breadcrumb justify-content-center mb-0 wow fadeInUp" data-wow-delay="0.3s">
+            <li class="breadcrumb-item"><a href="#">Home</a></li>
+            <li class="breadcrumb-item"><a href="#">Pages</a></li>
+            <li class="breadcrumb-item active text-white">Our Collection</li>
+        </ol>
+    </div>
+    <!-- Single Page Header End -->
+
+
+    <!-- Shop Page Start -->
+    <div class="container-fluid shop py-5">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="filter-accordion">
+
+                        <!-- Category 1 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">Tiles Categories</div>
+                            <div class="accordion-content">
+                                <ul>
+                                    <li>Floor Tiles</li>
+                                    <li>Wall Tiles</li>
+                                    <li>Porcelain Tiles</li>
+                                    <li>Ceramic Tiles</li>
+                                    <li>Outdoor Tiles</li>
+                                    <li>Parking Tiles</li>
+                                    <li>Marble Tiles</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Category 2 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">Select by Color</div>
+                            <div class="accordion-content">
+                                <ul>
+                                    <li>BEIGE</li>
+                                    <li>BLACK</li>
+                                    <li>BLUE</li>
+                                    <li>BROWN</li>
+                                    <li>CREAM</li>
+                                    <li>GREY</li>
+                                    <li>WHITE</li>
+                                    <li>GOLD</li>
+                                    <li>GREEN</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Category 3 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">Tile Sizes</div>
+                            <div class="accordion-content">
+                                <ul>
+                                    <li>300 x 600 mm</li>
+                                    <li>600 x 600 mm</li>
+                                    <li>600 x 1200 mm</li>
+                                    <li>800 x 1800 mm</li>
+                                    <li>1200 x 1200 mm</li>
+                                    <li>150 x 300 mm</li>
+                                    <li>200 x 400 mm</li>
+                                    <li>300 x 900 mm</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Category 4 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">Finish</div>
+                            <div class="accordion-content">
+                                <ul>
+                                    <li>Matt</li>
+                                    <li>Glossy</li>
+                                    <li>Matt + Glossy</li>
+                                    <li>Shiny</li>
+                                    <li>Matt + Metallic</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Category 5 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">Uses</div>
+                            <div class="accordion-content">
+                                <ul>
+                                    <li>Exterior</li>
+                                    <li>Interior</li>
+                                    <li>Floor</li>
+                                    <li>Wall</li>
+                                    <li>Wall & Floor</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-tags py-4">
+                        <h4 class="mb-3">PRODUCT TAGS</h4>
+                        <div class="product-tags-items bg-light rounded p-3">
+                            <a href="#" class="border rounded py-1 px-2 mb-2">New</a>
+                            <a href="#" class="border rounded py-1 px-2 mb-2">brand</a>
+                            <a href="#" class="border rounded py-1 px-2 mb-2">black</a>
+                            <a href="#" class="border rounded py-1 px-2 mb-2">white</a>
+                            <a href="#" class="border rounded py-1 px-2 mb-2">tablats</a>
+                            <a href="#" class="border rounded py-1 px-2 mb-2">phone</a>
+                            <a href="#" class="border rounded py-1 px-2 mb-2">camera</a>
+                            <a href="#" class="border rounded py-1 px-2 mb-2">drone</a>
+                            <a href="#" class="border rounded py-1 px-2 mb-2">talevision</a>
+                            <a href="#" class="border rounded py-1 px-2 mb-2">slaes</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-9 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="row g-4">
+                        <div class="col-xl-4 text-end">
+                            <div class="bg-light ps-3 py-3 rounded d-flex justify-content-between">
+                                <label for="electronics">Sort By:</label>
+                                <select id="electronics" name="electronicslist"
+                                    class="border-0 form-select-sm bg-light me-3" form="electronicsform">
+                                    <option value="volvo">Default Sorting</option>
+                                    <option value="volv">Nothing</option>
+                                    <option value="sab">Popularity</option>
+                                    <option value="saab">Newness</option>
+                                    <option value="opel">Average Rating</option>
+                                    <option value="audio">Low to high</option>
+                                    <option value="audi">High to low</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-xl-4">
+                            <ul class="nav nav-pills d-inline-flex text-center py-2 px-2 rounded bg-light mb-4">
+                                <li class="nav-item me-4">
+                                    <a class="bg-light" data-bs-toggle="pill" href="#tab-5">
+                                        <i class="fas fa-th fa-3x text-primary"></i>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="bg-light" data-bs-toggle="pill" href="#tab-6">
+                                        <i class="fas fa-bars fa-3x text-primary"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tab-content">
+                        <div id="tab-5" class="tab-pane fade show p-0 active">
+                            <div class="row g-4 product">
+                                <div class="col-lg-4">
+                                    <div class="product-item rounded wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="product-item-inner border rounded">
+                                            <div class="product-item-inner-item">
+                                                <img src="img/tiles-1 (1).jpg" class="img-fluid1 w-100 rounded-top"
+                                                    alt="">
+                                                <div class="product-new">New</div>
+                                                <div class="product-details">
+                                                    <a href="single.html"><i class="fa fa-eye fa-1x"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center rounded-bottom p-4">
+                                                <a style="color: #1871b0;" href="#" class="d-block mb-2">Floor Tiles</a>
+                                                <a href="#" class="d-block h4">300×600 mm</a>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="product-item-add border border-top-0 rounded-bottom text-center p-4 pt-0">
+                                            <a href="https://wa.link/k2ujsf"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4 mb-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now</a>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex">
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-random"></i></i></a>
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-heart"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product-item rounded wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="product-item-inner border rounded">
+                                            <div class="product-item-inner-item">
+                                                <img src="img/tiles-1 (1).jpg" class="img-fluid1 w-100 rounded-top"
+                                                    alt="">
+                                                <div class="product-new">New</div>
+                                                <div class="product-details">
+                                                    <a href="single.html"><i class="fa fa-eye fa-1x"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center rounded-bottom p-4">
+                                                <a style="color: #1871b0;" href="#" class="d-block mb-2">Floor Tiles</a>
+                                                <a href="#" class="d-block h4">300×600 mm</a>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="product-item-add border border-top-0 rounded-bottom text-center p-4 pt-0">
+                                            <a href="https://wa.link/k2ujsf"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4 mb-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now</a>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex">
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-random"></i></i></a>
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-heart"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product-item rounded wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="product-item-inner border rounded">
+                                            <div class="product-item-inner-item">
+                                                <img src="img/tiles-1 (1).jpg" class="img-fluid1 w-100 rounded-top"
+                                                    alt="">
+                                                <div class="product-new">New</div>
+                                                <div class="product-details">
+                                                    <a href="single.html"><i class="fa fa-eye fa-1x"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center rounded-bottom p-4">
+                                                <a style="color: #1871b0;" href="#" class="d-block mb-2">Floor Tiles</a>
+                                                <a href="#" class="d-block h4">300×600 mm</a>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="product-item-add border border-top-0 rounded-bottom text-center p-4 pt-0">
+                                            <a href="https://wa.link/k2ujsf"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4 mb-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now</a>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex">
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-random"></i></i></a>
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-heart"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product-item rounded wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="product-item-inner border rounded">
+                                            <div class="product-item-inner-item">
+                                                <img src="img/tiles-1 (1).jpg" class="img-fluid1 w-100 rounded-top"
+                                                    alt="">
+                                                <div class="product-new">New</div>
+                                                <div class="product-details">
+                                                    <a href="single.html"><i class="fa fa-eye fa-1x"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center rounded-bottom p-4">
+                                                <a style="color: #1871b0;" href="#" class="d-block mb-2">Floor Tiles</a>
+                                                <a href="#" class="d-block h4">300×600 mm</a>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="product-item-add border border-top-0 rounded-bottom text-center p-4 pt-0">
+                                            <a href="https://wa.link/k2ujsf"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4 mb-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now</a>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex">
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-random"></i></i></a>
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-heart"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product-item rounded wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="product-item-inner border rounded">
+                                            <div class="product-item-inner-item">
+                                                <img src="img/tiles-1 (1).jpg" class="img-fluid1 w-100 rounded-top"
+                                                    alt="">
+                                                <div class="product-new">New</div>
+                                                <div class="product-details">
+                                                    <a href="single.html"><i class="fa fa-eye fa-1x"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center rounded-bottom p-4">
+                                                <a style="color: #1871b0;" href="#" class="d-block mb-2">Floor Tiles</a>
+                                                <a href="#" class="d-block h4">300×600 mm</a>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="product-item-add border border-top-0 rounded-bottom text-center p-4 pt-0">
+                                            <a href="https://wa.link/k2ujsf"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4 mb-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now</a>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex">
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-random"></i></i></a>
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-heart"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product-item rounded wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="product-item-inner border rounded">
+                                            <div class="product-item-inner-item">
+                                                <img src="img/tiles-1 (1).jpg" class="img-fluid1 w-100 rounded-top"
+                                                    alt="">
+                                                <div class="product-new">New</div>
+                                                <div class="product-details">
+                                                    <a href="single.html"><i class="fa fa-eye fa-1x"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center rounded-bottom p-4">
+                                                <a style="color: #1871b0;" href="#" class="d-block mb-2">Floor Tiles</a>
+                                                <a href="#" class="d-block h4">300×600 mm</a>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="product-item-add border border-top-0 rounded-bottom text-center p-4 pt-0">
+                                            <a href="https://wa.link/k2ujsf"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4 mb-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now</a>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex">
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-random"></i></i></a>
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-heart"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product-item rounded wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="product-item-inner border rounded">
+                                            <div class="product-item-inner-item">
+                                                <img src="img/tiles-1 (1).jpg" class="img-fluid1 w-100 rounded-top"
+                                                    alt="">
+                                                <div class="product-new">New</div>
+                                                <div class="product-details">
+                                                    <a href="single.html"><i class="fa fa-eye fa-1x"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center rounded-bottom p-4">
+                                                <a style="color: #1871b0;" href="#" class="d-block mb-2">Floor Tiles</a>
+                                                <a href="#" class="d-block h4">300×600 mm</a>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="product-item-add border border-top-0 rounded-bottom text-center p-4 pt-0">
+                                            <a href="https://wa.link/k2ujsf"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4 mb-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now</a>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex">
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-random"></i></i></a>
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-heart"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product-item rounded wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="product-item-inner border rounded">
+                                            <div class="product-item-inner-item">
+                                                <img src="img/tiles-1 (1).jpg" class="img-fluid1 w-100 rounded-top"
+                                                    alt="">
+                                                <div class="product-new">New</div>
+                                                <div class="product-details">
+                                                    <a href="single.html"><i class="fa fa-eye fa-1x"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center rounded-bottom p-4">
+                                                <a style="color: #1871b0;" href="#" class="d-block mb-2">Floor Tiles</a>
+                                                <a href="#" class="d-block h4">300×600 mm</a>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="product-item-add border border-top-0 rounded-bottom text-center p-4 pt-0">
+                                            <a href="https://wa.link/k2ujsf"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4 mb-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now</a>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex">
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-random"></i></i></a>
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-heart"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product-item rounded wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="product-item-inner border rounded">
+                                            <div class="product-item-inner-item">
+                                                <img src="img/tiles-1 (1).jpg" class="img-fluid1 w-100 rounded-top"
+                                                    alt="">
+                                                <div class="product-new">New</div>
+                                                <div class="product-details">
+                                                    <a href="single.html"><i class="fa fa-eye fa-1x"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center rounded-bottom p-4">
+                                                <a style="color: #1871b0;" href="#" class="d-block mb-2">Floor Tiles</a>
+                                                <a href="#" class="d-block h4">300×600 mm</a>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="product-item-add border border-top-0 rounded-bottom text-center p-4 pt-0">
+                                            <a href="https://wa.link/k2ujsf"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4 mb-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now</a>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex">
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star text-primary"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-random"></i></i></a>
+                                                    <a href="#"
+                                                        class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                            class="rounded-circle btn-sm-square border"><i
+                                                                class="fas fa-heart"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 wow fadeInUp" data-wow-delay="0.1s">
+                                    <div class="pagination d-flex justify-content-center mt-5">
+                                        <a href="#" class="rounded">&laquo;</a>
+                                        <a href="#" class="active rounded">1</a>
+                                        <a href="#" class="rounded">2</a>
+                                        <a href="#" class="rounded">3</a>
+                                        <a href="#" class="rounded">&raquo;</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="tab-6" class="products tab-pane fade show p-0">
+                            <div class="row g-4 products-mini">
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="products-mini-item border">
+                                        <div class="row g-0">
+                                            <div class="col-5">
+                                                <div class="products-mini-img border-end h-100">
+                                                    <img src="./img/tiles-1 (4).jpg" class="img-fluid w-100 h-100"
+                                                        alt="Image">
+                                                    <div class="products-mini-icon rounded-circle bg-primary">
+                                                        <a href="#"><i class="fa fa-eye fa-1x text-white"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-7">
+                                                <div class="products-mini-content p-3">
+                                                    <a style="color:#1871b0;" href="#" class="d-block mb-2">Floor
+                                                        Tiles</a>
+                                                    <a href="#" class="d-block h4">G2356 <br> 600 * 300 </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="products-mini-add border p-3">
+                                            <a href="#"
+                                                class="btn btn-primary border-secondary rounded-pill py-2 px-4"><i
+                                                    class="fas fa-shopping-cart me-2"></i> Connect Now </a>
+                                            <div class="d-flex">
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-3"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-random"></i></i></a>
+                                                <a href="#"
+                                                    class="text-primary d-flex align-items-center justify-content-center me-0"><span
+                                                        class="rounded-circle btn-sm-square border"><i
+                                                            class="fas fa-heart"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 wow fadeInUp" data-wow-delay="0.1s">
+                                    <div class="pagination d-flex justify-content-center mt-5">
+                                        <a href="#" class="rounded">&laquo;</a>
+                                        <a href="#" class="active rounded">1</a>
+                                        <a href="#" class="rounded">2</a>
+                                        <a href="#" class="rounded">3</a>
+                                        <a href="#" class="rounded">&raquo;</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Shop Page End -->
+
+    <!-- Product Banner Start -->
+    <div class="container-fluid py-5">
+        <div class="container pb-5">
+            <div class="row g-4">
+                <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.1s">
+                    <a href="#">
+                        <div class="bg-primary rounded position-relative">
+                            <img src="img/product-banner.jpg" class="img-fluid w-100 rounded" alt="">
+                            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center rounded p-4"
+                                style="background: rgba(255, 255, 255, 0.5);">
+                                <h3 class="display-5 text-primary">EOS Rebel <br> <span>T7i Kit</span></h3>
+                                <p class="fs-4 text-muted">$899.99</p>
+                                <a href="#" class="btn btn-primary rounded-pill align-self-start py-2 px-4">Shop Now</a>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.2s">
+                    <a href="#">
+                        <div class="text-center bg-primary rounded position-relative">
+                            <img src="img/product-banner-2.jpg" class="img-fluid w-100" alt="">
+                            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center rounded p-4"
+                                style="background: rgba(242, 139, 0, 0.5);">
+                                <h2 class="display-2 text-secondary">SALE</h2>
+                                <h4 class="display-5 text-white mb-4">Get UP To 50% Off</h4>
+                                <a href="#" class="btn btn-secondary rounded-pill align-self-center py-2 px-4">Shop
+                                    Now</a>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Product Banner End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s">
+        <div class="container py-5">
+            <div class="row g-4 rounded mb-5" style="background: rgba(255, 255, 255, .03);">
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="rounded p-4">
+                        <div class="rounded-circle bg-secondary d-flex align-items-center justify-content-center mb-4"
+                            style="width: 70px; height: 70px;">
+                            <i class="fas fa-map-marker-alt fa-2x text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white">Address</h4>
+                            <p class="mb-2 text-white">123 Street New York.USA</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="rounded p-4">
+                        <div class="rounded-circle bg-secondary d-flex align-items-center justify-content-center mb-4"
+                            style="width: 70px; height: 70px;">
+                            <i class="fas fa-envelope fa-2x text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white">Mail Us</h4>
+                            <p class="mb-2 text-white">info@example.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="rounded p-4">
+                        <div class="rounded-circle bg-secondary d-flex align-items-center justify-content-center mb-4"
+                            style="width: 70px; height: 70px;">
+                            <i class="fa fa-phone-alt fa-2x text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white">Telephone</h4>
+                            <p class="mb-2 text-white">(+012) 3456 7890</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="rounded p-4">
+                        <div class="rounded-circle bg-secondary d-flex align-items-center justify-content-center mb-4"
+                            style="width: 70px; height: 70px;">
+                            <i class="fab fa-firefox-browser fa-2x text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white">Yoursite@ex.com</h4>
+                            <p class="mb-2 text-white">(+012) 3456 7890</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-5">
+                <div class="col-md-6 col-lg-6 col-xl-4">
+                    <div class="footer-item d-flex flex-column">
+                        <div class="footer-item">
+                            <h4 class="text-primary mb-4">Newsletter</h4>
+                            <p class="mb-3 text-white">Dolor amet sit justo amet elitr clita ipsum elitr est.Lorem ipsum
+                                dolor sit
+                                amet, consectetur adipiscing elit consectetur adipiscing elit.</p>
+                            <div class="position-relative mx-auto rounded-pill">
+                                <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text"
+                                    placeholder="Enter your email">
+                                <button type="button"
+                                    class="btn btn-primary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">SignUp</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-4">
+                    <div class="footer-item d-flex flex-column">
+                        <h4 class="text-primary mb-4">Our Policies</h4>
+                        <a href="#" class="text-white"><i class="fas fa-angle-right me-2"></i> Privacy Policy</a>
+                        <a href="#" class="text-white"><i class="fas fa-angle-right me-2"></i> Terms & Conditions</a>
+                        <a href="#" class="text-white"><i class="fas fa-angle-right me-2"></i> Warranty</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-4">
+                    <div class="footer-item d-flex flex-column">
+                        <h4 class="text-primary mb-4">Quick Links</h4>
+                        <a href="#" class="text-white"><i class="fas fa-angle-right me-2"></i> Our Bestsellers</a>
+                        <a href="#" class="text-white"><i class="fas fa-angle-right me-2"></i> New Arrivals</a>
+                        <a href="#" class="text-white"><i class="fas fa-angle-right me-2"></i> Affiliates</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-md-0">
+                    <span class="text-white"><a href="#" class="border-bottom text-white"><i
+                                class="fas fa-copyright text-light me-2"></i>Your Site Name</a>, All right
+                        reserved.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+     <script>
+        window.addEventListener("scroll", function () {
+            const header = document.querySelector(".top-header");
+            if (window.scrollY > 80) {
+                header.classList.add("sticky");
+            } else {
+                header.classList.remove("sticky");
+            }
+        });
+    </script>
+
+    <script>
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+
+                // Close all other accordions
+                document.querySelectorAll('.accordion-content').forEach(content => {
+                    if (content !== header.nextElementSibling) {
+                        content.style.maxHeight = null;
+                    }
+                });
+
+                let content = header.nextElementSibling;
+
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                }
+
+            });
+        });
+    </script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
